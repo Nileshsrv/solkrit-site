@@ -1,0 +1,76 @@
+/* Design tokens. Light is the default; dark applies when <html data-theme="dark"> (see ThemeToggle). */
+:root {
+  color-scheme: light;
+
+  --paper: #f4f2ee;
+  --surface: #fbfaf7;
+  --ink: #0e0f11;
+  --muted: #5b5f66;
+  --hairline: #d9d6cf;
+  --hairline-soft: rgb(14 15 17 / 0.06);
+  --accent: #0b5d4b;
+  --accent-ink: #0b5d4b; /* accent used as text */
+  --on-accent: #ffffff;
+  --accent-tint: #dcefe8;
+
+  --glass-bg: rgb(244 242 238 / 0.72);
+  --glass-solid: rgb(244 242 238 / 0.97);
+  --glass-border: rgb(14 15 17 / 0.1);
+  --glow: rgb(11 93 75 / 0.12);
+  --glow-2: rgb(11 93 75 / 0.08);
+  --dot: rgb(14 15 17 / 0.09);
+  --grid-line: rgb(14 15 17 / 0.035);
+
+  --font-sans: 'Inter Tight Variable', 'Inter Tight Fallback', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  --fs-display: clamp(2.75rem, 7vw, 6rem);
+  --fs-h2: clamp(2rem, 4.2vw, 3.5rem);
+  --fs-h3: clamp(1.25rem, 1.6vw, 1.5rem);
+  --fs-lead: clamp(1.25rem, 2vw, 1.75rem);
+  --fs-body: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
+  --fs-mono: 0.75rem;
+
+  --radius: 4px;
+  --radius-lg: 6px;
+  --gutter: clamp(1rem, 2.5vw, 1.5rem);
+  --page-pad: clamp(1rem, 4vw, 3rem);
+  --max: 1360px;
+  --nav-h: 64px;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur: 200ms;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --paper: #0e0f11;
+  --surface: #15171a;
+  --ink: #f1efea;
+  --muted: #a4a8ae;
+  --hairline: #2d3035;
+  --hairline-soft: rgb(241 239 234 / 0.06);
+  --accent: #5ccaa6;
+  --accent-ink: #6fd6b3;
+  --on-accent: #04211a;
+  --accent-tint: #123229;
+
+  --glass-bg: rgb(14 15 17 / 0.7);
+  --glass-solid: rgb(14 15 17 / 0.97);
+  --glass-border: rgb(241 239 234 / 0.1);
+  --glow: rgb(92 202 166 / 0.1);
+  --glow-2: rgb(92 202 166 / 0.06);
+  --dot: rgb(241 239 234 / 0.07);
+  --grid-line: rgb(241 239 234 / 0.03);
+}
+
+/* Metric-adjusted fallback to limit layout shift while Inter Tight loads. */
+@font-face {
+  font-family: 'Inter Tight Fallback';
+  src: local('Arial');
+  size-adjust: 94%;
+  ascent-override: 98%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}

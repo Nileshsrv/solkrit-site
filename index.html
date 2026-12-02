@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Solkrit | Hardware, firmware, mechanical, software and AI product development</title>
+    <meta
+      name="description"
+      content="Solkrit is a Bengaluru team that takes hardware products from idea to launch and beyond: PCB design, firmware, mechanical, manufacturing, software and AI under one roof."
+    />
+    <link rel="canonical" href="https://www.solkrit.in/" />
+    <meta name="theme-color" content="#f4f2ee" />
+    <meta name="color-scheme" content="light" />
+    <script>
+      // Light on first visit; remember an explicit choice. Runs before paint to avoid a flash.
+      try {
+        if (localStorage.getItem('solkrit-theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+          document.querySelector('meta[name="theme-color"]').content = '#0e0f11';
+        }
+      } catch (e) {}
+    </script>
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Solkrit" />
+    <meta property="og:url" content="https://www.solkrit.in/" />
+    <meta property="og:title" content="Solkrit | From idea to launch, and beyond." />
+    <meta
+      property="og:description"
+      content="Hardware, firmware, mechanical, software and AI under one team. Bengaluru, India."
+    />
+    <meta property="og:image" content="https://www.solkrit.in/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Solkrit: From idea to launch, and beyond." />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Solkrit | From idea to launch, and beyond." />
+    <meta
+      name="twitter:description"
+      content="Hardware, firmware, mechanical, software and AI under one team. Bengaluru, India."
+    />
+    <meta name="twitter:image" content="https://www.solkrit.in/og.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Solkrit",
+        "url": "https://www.solkrit.in/",
+        "logo": "https://www.solkrit.in/brand/solkrit-logo-512.png",
+        "email": "requirements@solkrit.in",
+        "telephone": "+91-8639133508",
+        "description": "Hardware, firmware, mechanical, software and AI product development under one team.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bengaluru",
+          "addressRegion": "Karnataka",
+          "addressCountry": "IN"
+        },
+        "founder": { "@type": "Person", "name": "Dhanesh Baheti" },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "requirements@solkrit.in",
+          "telephone": "+91-8639133508",
+          "areaServed": "IN"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"><!--app--></div>
+    <noscript>
+      <p style="padding: 1rem; font-family: system-ui">
+        Email <a href="mailto:requirements@solkrit.in">requirements@solkrit.in</a> or call
+        <a href="tel:8639133508">8639133508</a>.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
