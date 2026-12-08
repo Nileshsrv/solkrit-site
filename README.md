@@ -1,5 +1,5 @@
 # Solkrit website
-
+LIVE AT: [https://solkrit.nileshsrv.cv](https://solkrit.nileshsrv.cv))
 Marketing site for [solkrit.in](https://www.solkrit.in/). Single page, static output, no backend.
 
 Stack: Vite, React 19, TypeScript (strict), plain CSS with custom properties, GSAP + ScrollTrigger for motion, Three.js for the hero figure only. Fonts are self-hosted (Inter Tight, JetBrains Mono).
